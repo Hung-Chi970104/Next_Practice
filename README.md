@@ -1,1 +1,1 @@
-# Next_Practice
+# Next.js Practice
